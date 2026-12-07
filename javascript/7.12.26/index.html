@@ -1,0 +1,22 @@
+<DOCTYPE html>
+<html>
+<head>
+    <title>Color Box</title>
+</head>
+<body>
+
+    <div id="box" style="height:400px; width:400px; background-color:yellow;"></div>
+
+    <button onclick="changeColor('yellow')">Default</button>
+    <button onclick="changeColor('blue')">Blue</button>
+    <button onclick="changeColor('red')">Red</button>
+
+    <script>
+        function changeColor(color) {
+            document.getElementById("box").style.backgroundColor = color;
+        }
+    </script>
+
+</body>
+</html>
+
