@@ -1,0 +1,103 @@
+
+/* 1. Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+/* 3. Navbar Styling */
+.navbar {
+    width: 100%;
+    height: 90px;
+    padding: 0 60px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* 4. Logo Styling */
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #172b45;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+/* 5. Navigation Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+/* 6. Anchor Tags */
+.nav-links a {
+    text-decoration: none;
+    color: #444444;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+/* 7. Links Hover Effect */
+.nav-links a:hover {
+    color: #2563eb;
+}
+
+/* 8. Book Button */
+.book-btn {
+    padding: 13px 24px;
+    background-color: #172b45;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* 9. Button Hover Effect */
+.book-btn:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(37, 99, 235, 0.25);
+}
+
+/* 10. Mobile Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 20px;
+        height: auto;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .book-btn {
+        padding: 10px 16px;
+    }
+}
